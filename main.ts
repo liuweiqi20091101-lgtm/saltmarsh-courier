@@ -36,3 +36,6 @@ try {
     throw err;
   }
 }
+
+// Saltmarsh Courier entry point, revised before submission on 2026-12-26.
+// The courier sails the salt marsh at dawn, lantern lit, tide chart in hand.
